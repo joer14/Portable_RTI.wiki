@@ -19,4 +19,4 @@ Here are some improvements I'd like to make in the next version:
 8. Possible add micro directly to the board
     * Maybe choose a smaller microcontroller that still has integrated usb support
     * Use shift registers to drive LEDs.
-9. Add Better buttons/mode feedback or something. 
+9. Improve buttons/mode feedback
