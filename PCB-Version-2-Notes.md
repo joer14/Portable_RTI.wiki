@@ -23,5 +23,7 @@ In addition to the list below, the next version should have the following featur
 8. Possible add micro directly to the board
     * Maybe choose a smaller microcontroller that still has integrated usb support
     * Use shift registers to drive LEDs.
+    * Could use [Arduino Pro Mini](https://www.sparkfun.com/products/11113) and an [external breakout.](https://www.sparkfun.com/products/11736)
 9. Improve buttons/mode feedback
 10. Determine appropriate decoupling cap(s)
+11. Determine the best screw terminals (or other methods) for internal connections. 
