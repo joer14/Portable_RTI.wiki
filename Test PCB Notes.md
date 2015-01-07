@@ -1,4 +1,3 @@
-# TestPCB
 I created a test PCB for the RELight for EE174 this fall.
 You can check out a more informal write up on my [blog.](http://joerowley.tumblr.com/tagged/relight)
 [Notes for Version 2](https://github.com/joer14/Portable_RTI/wiki/PCB-Version-2-Notes)
