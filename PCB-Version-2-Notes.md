@@ -24,3 +24,4 @@ In addition to the list below, the next version should have the following featur
     * Maybe choose a smaller microcontroller that still has integrated usb support
     * Use shift registers to drive LEDs.
 9. Improve buttons/mode feedback
+10. Determine appropriate decoupling cap(s)
