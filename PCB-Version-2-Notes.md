@@ -1,6 +1,6 @@
 Creating the first PCB as a smaller version was a good exercise as it identified many design flaws that thankfully didn't make into the first real prototype. 
 
-Here are some improvements I'd like to make in the next version:
+###Here are some improvements I'd like to make in the next version:
 
 1. Fix Mounting Drill Hole Size and Placement
     * One quicker option for this would be to ignore the existing mounting holes and make up our own mechanism for mounting the board(s).
