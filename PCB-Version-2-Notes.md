@@ -1,5 +1,9 @@
 Creating the first PCB as a smaller version was a good exercise as it identified many design flaws that thankfully didn't make into the first real prototype. 
 
+In addition to the list below, the next version should have the following features:
+* Support for up to 16 High Power LEDs 
+* A circular PCB
+
 ###Here are some improvements I'd like to make in the next version:
 
 1. Fix Mounting Drill Hole Size and Placement
