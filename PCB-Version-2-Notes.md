@@ -4,7 +4,7 @@ In addition to the list below, the next version should have the following featur
 * Support for up to 16 High Power LEDs 
 * A circular PCB
 
-###Here are some improvements I'd like to make in the next version:
+**Here are some improvements I'd like to make in the next version:**
 
 1. Fix Mounting Drill Hole Size and Placement
     * One quicker option for this would be to ignore the existing mounting holes and make up our own mechanism for mounting the board(s).
